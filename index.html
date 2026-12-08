@@ -86,10 +86,10 @@
 <main>
   <section class="panel">
     <h2>Customer message</h2>
-    <textarea id="msg" placeholder="e.g. There's a Rs 18,400 charge from an electronics store I've never heard of. I didn't make this!"></textarea>
+    <textarea id="msg" placeholder="e.g. There's a $220 charge from an electronics store I've never heard of. I didn't make this!"></textarea>
     <div class="ctx">
-      <label>Amount<input id="amount" inputmode="decimal" placeholder="18400" /></label>
-      <label>Currency<input id="currency" placeholder="INR" /></label>
+      <label>Amount<input id="amount" inputmode="decimal" placeholder="220" /></label>
+      <label>Currency<input id="currency" placeholder="USD" /></label>
       <label>Channel<input id="channel" placeholder="app chat" /></label>
     </div>
     <div class="row">
@@ -112,10 +112,10 @@
 
 <script>
 const SAMPLES = [
-  { label: "Unknown charge", message: "There's a Rs 18,400 charge from some electronics store I've never heard of on my credit card. I didn't make this! Please block my card right now.", context: { amount: 18400, currency: "INR", channel: "app chat" } },
-  { label: "UPI stuck", message: "Sent 12,000 to my landlord via UPI on Monday, money got debited from my account but he says it's not credited. Rent is due tomorrow, please help asap.", context: { amount: 12000, currency: "INR", channel: "app chat" } },
-  { label: "Refund, 3rd contact", message: "This is the THIRD time I'm writing. I returned the shoes 3 weeks ago and still no refund. Ticket #48213. If this isn't fixed by Friday I'm filing a complaint with the banking ombudsman.", context: { amount: 3499, currency: "INR", channel: "email" } },
-  { label: "Charged twice", message: "Hi, I think I got charged twice for my Netflix subscription this month, both 649. Could you check and reverse one? Thanks.", context: { amount: 649, currency: "INR", channel: "app chat" } },
+  { label: "Unknown charge", message: "There's a $220 charge from some electronics store I've never heard of on my credit card. I didn't make this! Please block my card right now.", context: { amount: 220, currency: "USD", channel: "app chat" } },
+  { label: "Zelle stuck", message: "Sent $950 to my landlord via Zelle on Monday, money got debited from my account but he says it's not credited. Rent is due tomorrow, please help asap.", context: { amount: 950, currency: "USD", channel: "app chat" } },
+  { label: "Refund, 3rd contact", message: "This is the THIRD time I'm writing. I returned the shoes 3 weeks ago and still no refund. Ticket #48213. If this isn't fixed by Friday I'm filing a complaint with the CFPB.", context: { amount: 42, currency: "USD", channel: "email" } },
+  { label: "Charged twice", message: "Hi, I think I got charged twice for my Netflix subscription this month, both $15.49. Could you check and reverse one? Thanks.", context: { amount: 15.49, currency: "USD", channel: "app chat" } },
   { label: "OTP I didn't ask for", message: "I just got 3 OTPs for a login I didn't request and now my app says a new device was added. I can't log in anymore. What is happening??", context: { channel: "phone" } },
   { label: "Ambiguous", message: "hey the payment thing from yesterday is still showing weird, can someone look", context: {} },
   { label: "Not a problem", message: "Do you offer any cashback on fuel purchases with the platinum card?", context: { channel: "app chat" } },

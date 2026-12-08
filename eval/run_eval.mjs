@@ -124,7 +124,7 @@ const report = `# Jev Dispute Router: eval report
 
 ${mock ? "> **MOCK RUN.** These numbers come from keyword heuristics, not Jev. They only prove the pipeline works. Re-run with `TYPESAFE_API_KEY` set for real results.\n" : ""}
 - Model: \`${tag}\` · Items scored: ${N} / ${items.length} · Generated: ${new Date().toISOString()}
-- Dataset: synthetic complaints written for this demo (US + India, incl. Hinglish, sarcasm, hedged and multi-issue cases). Labels are the author's judgment.
+- Dataset: synthetic complaints written for this demo (US, in USD, incl. slang, sarcasm, hedged and multi-issue cases). Labels are the author's judgment.
 
 ## Headline
 

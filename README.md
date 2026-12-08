@@ -63,7 +63,7 @@ Using OpenRouter instead of a TypeSafe key: set `TYPESAFE_BASE_URL=https://openr
 npm run eval          # calls Jev once per item, caches raw answers, writes eval/results/report-<model>.md
 ```
 
-`eval/dataset.jsonl` holds 40 synthetic complaints (US and India, including Hinglish, sarcasm, hedged and multi-issue cases), each labeled with category, fraud yes/no and urgency level. The report covers:
+`eval/dataset.jsonl` holds 40 synthetic US complaints in USD (including slang, sarcasm, hedged and multi-issue cases), each labeled with category, fraud yes/no and urgency level. The report covers:
 
 - category accuracy, per-class precision/recall and a confusion matrix
 - **coverage vs accuracy** as the auto-route threshold moves from 0.5 to 0.95

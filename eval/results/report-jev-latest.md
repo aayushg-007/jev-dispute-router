@@ -1,8 +1,8 @@
 # Jev Dispute Router: eval report
 
 
-- Model: `jev-latest` · Items scored: 40 / 40 · Generated: 2026-12-08T19:14:28.107Z
-- Dataset: synthetic complaints written for this demo (US + India, incl. Hinglish, sarcasm, hedged and multi-issue cases). Labels are the author's judgment.
+- Model: `jev-latest` · Items scored: 40 / 40 · Generated: 2026-12-08T19:37:42.974Z
+- Dataset: synthetic complaints written for this demo (US, in USD, incl. slang, sarcasm, hedged and multi-issue cases). Labels are the author's judgment.
 
 ## Headline
 
@@ -11,10 +11,10 @@
 | Category accuracy (top choice) | 100.0% (40/40) |
 | Auto-routed at 0.8 threshold | 95.0% of tickets, 100.0% accurate |
 | Fraud recall / precision at 0.7 | 100.0% / 100.0% |
-| Urgency within 1 level | 97.5% (exact 80.0%, MAE 0.20) |
-| Jev latency p50 / p95 | 200 ms / 582 ms |
-| Avg input tokens per ticket (9 questions) | 1197 |
-| Est. cost per 1,000 tickets | $0.0479 at $0.04/1M input tokens |
+| Urgency within 1 level | 97.5% (exact 85.0%, MAE 0.21) |
+| Jev latency p50 / p95 | 195 ms / 335 ms |
+| Avg input tokens per ticket (9 questions) | 1195 |
+| Est. cost per 1,000 tickets | $0.0478 at $0.04/1M input tokens |
 
 ## Coverage vs accuracy (category auto-route threshold)
 
@@ -26,7 +26,7 @@ Higher threshold = fewer tickets auto-routed, but the ones that are should be ri
 | 0.6 | 97.5% | 100.0% | 0 |
 | 0.7 | 97.5% | 100.0% | 0 |
 | 0.8 | 95.0% | 100.0% | 0 |
-| 0.9 | 95.0% | 100.0% | 0 |
+| 0.9 | 92.5% | 100.0% | 0 |
 | 0.95 | 90.0% | 100.0% | 0 |
 
 ## Fraud signal (max of fraud_signal, account_compromise)
