@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.vercel/
+eval/results/raw-MOCK.jsonl
+eval/results/report-MOCK.md
+.DS_Store

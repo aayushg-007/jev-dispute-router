@@ -1,0 +1,16 @@
+{
+  "name": "jev-dispute-router",
+  "version": "1.0.0",
+  "description": "Fintech complaint triage with TypeSafe's Jev: typed decisions, risk-scaled thresholds, and an eval harness.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node server.mjs",
+    "dev:mock": "JEV_MOCK=1 node server.mjs",
+    "eval": "node eval/run_eval.mjs",
+    "eval:mock": "JEV_MOCK=1 node eval/run_eval.mjs"
+  }
+}
