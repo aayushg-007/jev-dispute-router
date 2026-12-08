@@ -6,3 +6,4 @@ node_modules/
 eval/results/raw-MOCK.jsonl
 eval/results/report-MOCK.md
 .DS_Store
+.vercel

@@ -2,6 +2,8 @@
 
 Fintech complaint triage built on [Jev](https://docs.typesafe.ai/introduction), TypeSafe AI's System One model.
 
+**Live demo:** https://jev-dispute-router.vercel.app (the hosted demo runs Jev via [OpenRouter](https://openrouter.ai), model `typesafe/jev-1.14`)
+
 A customer writes in about a payment problem. One Jev request answers nine typed questions about the message, and a small routing policy in code turns those probabilities into an operational decision: **auto-route**, **route but have an agent confirm**, or **hand to a human**, plus a priority and next actions.
 
 The point of the demo is the part between the model and the action: picking thresholds by the cost of being wrong, and measuring the trade-off with an eval.
